@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import { PortableText } from '@portabletext/react'
 import Sidebar from '@/components/Sidebar'
-import RelatedPosts from '@/components/RelatedPosts'
+import RelatedPosts from '@/components/post/RelatedPosts'
 import { customPortableTextComponents } from '@/components/PortableTextComponents'
 import ProgressiveImage from '@/components/ProgressiveImage'
 import '@/css/postDetail.css'
