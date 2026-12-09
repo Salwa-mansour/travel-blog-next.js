@@ -110,6 +110,11 @@ export default function HeaderNav({ siteData }: HeaderNavProps) {
             </Link>
           </li>
           <li>
+            <Link href="/climatepage" onClick={handleLinkClick}>
+              climate page
+            </Link>
+          </li>
+          <li>
             <Link href="/about" onClick={handleLinkClick}>
               about
             </Link>
